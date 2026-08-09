@@ -1,0 +1,31 @@
+id,title,category,brand,price,stock,rating,discountpercentage,cost_price,profit_margin,inventory_value,stock_risk,price_segment
+1,Essence Mascara Lash Princess,beauty,Essence,9.99,99,2.56,10.48,6.49,35.04,642.51,Healthy,Budget
+2,Eyeshadow Palette with Mirror,beauty,Glamour Beauty,19.99,34,2.86,18.19,12.99,35.02,441.66,Medium Stock,Budget
+3,Powder Canister,beauty,Velvet Touch,14.99,89,4.64,9.84,9.74,35.02,866.86,Healthy,Budget
+4,Red Lipstick,beauty,Chic Cosmetics,12.99,91,4.36,12.16,8.44,35.03,768.04,Healthy,Budget
+5,Red Nail Polish,beauty,Nail Couture,8.99,79,4.32,11.44,5.84,35.04,461.36,Healthy,Budget
+6,Calvin Klein CK One,fragrances,Calvin Klein,49.99,29,4.37,1.89,32.49,35.01,942.21,Medium Stock,Budget
+7,Chanel Coco Noir Eau De,fragrances,Chanel,129.99,58,4.26,16.51,84.49,35.0,4900.42,Healthy,Mid-Range
+8,Dior J'adore,fragrances,Dior,89.99,98,3.8,14.72,58.49,35.0,5732.02,Healthy,Mid-Range
+9,Dolce Shine Eau de,fragrances,Dolce & Gabbana,69.99,4,3.96,0.62,45.49,35.01,181.96,Low Stock,Mid-Range
+10,Gucci Bloom Eau de,fragrances,Gucci,79.99,91,2.74,14.39,51.99,35.0,4731.09,Healthy,Mid-Range
+11,Annibale Colombo Bed,furniture,Annibale Colombo,1899.99,88,4.77,8.57,1234.99,35.0,108679.12,Healthy,Premium
+12,Annibale Colombo Sofa,furniture,Annibale Colombo,2499.99,60,3.92,14.4,1624.99,35.0,97499.4,Healthy,Premium
+13,Bedside Table African Cherry,furniture,Furniture Co.,299.99,64,2.87,19.09,194.99,35.0,12479.36,Healthy,Premium
+14,Knoll Saarinen Executive Conference Chair,furniture,Knoll,499.99,26,4.88,2.01,324.99,35.0,8449.74,Medium Stock,Premium
+15,Wooden Bathroom Sink With Mirror,furniture,Bath Trends,799.99,7,3.59,8.8,519.99,35.0,3639.93,Low Stock,Premium
+16,Apple,groceries,,1.99,8,4.19,12.62,1.29,35.18,10.32,Low Stock,Budget
+17,Beef Steak,groceries,,12.99,86,4.47,9.61,8.44,35.03,725.84,Healthy,Budget
+18,Cat Food,groceries,,8.99,46,3.13,9.58,5.84,35.04,268.64,Medium Stock,Budget
+19,Chicken Meat,groceries,,9.99,97,3.19,13.7,6.49,35.04,629.53,Healthy,Budget
+20,Cooking Oil,groceries,,4.99,10,4.8,9.33,3.24,35.07,32.4,Low Stock,Budget
+21,Cucumber,groceries,,1.49,84,4.07,0.16,0.97,34.9,81.48,Healthy,Budget
+22,Dog Food,groceries,,10.99,71,4.55,10.27,7.14,35.03,506.94,Healthy,Budget
+23,Eggs,groceries,,2.99,9,2.53,11.05,1.94,35.12,17.46,Low Stock,Budget
+24,Fish Steak,groceries,,14.99,74,3.78,4.23,9.74,35.02,720.76,Healthy,Budget
+25,Green Bell Pepper,groceries,,1.29,33,3.25,0.16,0.84,34.88,27.72,Medium Stock,Budget
+26,Green Chili Pepper,groceries,,0.99,3,3.66,1.0,0.64,35.35,1.92,Low Stock,Budget
+27,Honey Jar,groceries,,6.99,34,3.97,14.4,4.54,35.05,154.36,Medium Stock,Budget
+28,Ice Cream,groceries,,5.49,27,3.39,8.69,3.57,34.97,96.39,Medium Stock,Budget
+29,Juice,groceries,,3.99,50,3.94,12.06,2.59,35.09,129.5,Healthy,Budget
+30,Kiwi,groceries,,2.49,99,4.93,15.22,1.62,34.94,160.38,Healthy,Budget

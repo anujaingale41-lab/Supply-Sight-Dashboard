@@ -1,0 +1,31 @@
+product_id,product_name,category,warehouse,supplier,current_stock,reorder_point,supplier_lead_time,holding_cost_per_unit,inventory_value,inventory_status
+1,Essence Mascara Lash Princess,beauty,Pune Hub,NextGen Wholesale,98,89,4,14.99,636.02,Low Buffer
+2,Eyeshadow Palette with Mirror,beauty,Mumbai Hub,NextGen Wholesale,85,78,5,6.91,1104.15,Low Buffer
+3,Powder Canister,beauty,Mumbai Hub,Urban Distributors,224,73,8,14.26,2181.76,Healthy
+4,Red Lipstick,beauty,Hyderabad Hub,Urban Distributors,427,83,2,8.77,3603.88,Healthy
+5,Red Nail Polish,beauty,Pune Hub,Global Traders,443,59,4,16.95,2587.12,Healthy
+6,Calvin Klein CK One,fragrances,Bangalore Hub,Prime Supply Co,386,35,6,15.38,12541.14,Healthy
+7,Chanel Coco Noir Eau De,fragrances,Delhi Hub,NextGen Wholesale,120,66,5,3.74,10138.8,Healthy
+8,Dior J'adore,fragrances,Hyderabad Hub,Prime Supply Co,311,81,14,10.73,18190.39,Healthy
+9,Dolce Shine Eau de,fragrances,Pune Hub,Prime Supply Co,93,79,3,4.35,4230.57,Low Buffer
+10,Gucci Bloom Eau de,fragrances,Hyderabad Hub,Vertex Supply Chain,154,54,13,16.95,8006.46,Healthy
+11,Annibale Colombo Bed,furniture,Hyderabad Hub,Global Traders,266,92,6,10.7,328507.34,Healthy
+12,Annibale Colombo Sofa,furniture,Mumbai Hub,Vertex Supply Chain,360,96,10,15.43,584996.4,Healthy
+13,Bedside Table African Cherry,furniture,Mumbai Hub,Vertex Supply Chain,427,90,7,12.61,83260.73,Healthy
+14,Knoll Saarinen Executive Conference Chair,furniture,Mumbai Hub,Prime Supply Co,218,75,2,3.42,70847.82,Healthy
+15,Wooden Bathroom Sink With Mirror,furniture,Delhi Hub,Global Traders,446,37,6,5.34,231915.54,Healthy
+16,Apple,groceries,Bangalore Hub,Vertex Supply Chain,318,89,11,7.08,410.22,Healthy
+17,Beef Steak,groceries,Bangalore Hub,Prime Supply Co,20,97,3,5.98,168.8,Reorder Needed
+18,Cat Food,groceries,Mumbai Hub,Urban Distributors,293,68,9,19.33,1711.12,Healthy
+19,Chicken Meat,groceries,Delhi Hub,Urban Distributors,318,87,5,8.03,2063.82,Healthy
+20,Cooking Oil,groceries,Hyderabad Hub,Prime Supply Co,176,43,6,5.8,570.24,Healthy
+21,Cucumber,groceries,Bangalore Hub,Vertex Supply Chain,50,54,4,11.52,48.5,Reorder Needed
+22,Dog Food,groceries,Delhi Hub,Vertex Supply Chain,391,33,10,9.88,2791.74,Healthy
+23,Eggs,groceries,Bangalore Hub,Urban Distributors,458,91,12,3.78,888.52,Healthy
+24,Fish Steak,groceries,Pune Hub,Urban Distributors,175,86,7,18.39,1704.5,Healthy
+25,Green Bell Pepper,groceries,Mumbai Hub,Vertex Supply Chain,417,59,12,17.88,350.28,Healthy
+26,Green Chili Pepper,groceries,Bangalore Hub,NextGen Wholesale,200,78,12,19.06,128.0,Healthy
+27,Honey Jar,groceries,Delhi Hub,Global Traders,133,59,14,11.11,603.82,Healthy
+28,Ice Cream,groceries,Bangalore Hub,Urban Distributors,338,71,12,10.49,1206.66,Healthy
+29,Juice,groceries,Delhi Hub,Prime Supply Co,229,95,10,11.44,593.11,Healthy
+30,Kiwi,groceries,Bangalore Hub,Urban Distributors,293,84,14,2.72,474.66,Healthy
